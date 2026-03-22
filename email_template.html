@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Email Template</title>
+<style>
+  body { margin:0; padding:0; background:#f4f6f9; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; }
+  .wrapper { width:100%; background:#f4f6f9; padding:24px 0; }
+  .container { max-width:600px; margin:0 auto; background:#ffffff; border-radius:8px; overflow:hidden; box-shadow:0 2px 12px rgba(0,0,0,0.08); }
+  .banner img { width:100%; display:block; }
+  .body-text { padding:28px 32px 8px; color:#1a1a2e; font-size:15px; line-height:1.7; }
+  .body-text p { margin:0 0 16px; }
+  .insight-block { background:#f0faf7; border-left:3px solid #00d4aa; padding:12px 16px; margin:16px 0; border-radius:0 6px 6px 0; color:#0a4d3a; font-size:14px; }
+  .cta-block { padding:20px 32px 24px; text-align:center; }
+  .cta-btn { display:inline-block; background:linear-gradient(135deg, #00d4aa 0%, #00a882 100%); color:#ffffff !important; text-decoration:none; font-weight:700; font-size:15px; padding:14px 36px; border-radius:6px; letter-spacing:0.3px; }
+  .cta-sub { font-size:12px; color:#888; margin-top:10px; }
+  .ps-block { padding:0 32px 24px; font-size:13px; color:#555; border-top:1px solid #eee; padding-top:20px; }
+  .ps-block strong { color:#0a1228; }
+  .sig-block { padding:0 32px 28px; font-size:14px; color:#333; }
+  .sig-name { font-weight:700; color:#0a1228; font-size:15px; }
+  .sig-url a { color:#00a882; text-decoration:none; font-weight:600; }
+  .footer { background:#0a1228; color:#8899aa; font-size:11px; text-align:center; padding:14px 20px; }
+  .footer a { color:#00d4aa; text-decoration:none; }
+  /* Tracking pixel — hidden */
+  .tpx { display:none; width:1px; height:1px; }
+</style>
+</head>
+<body>
+<div class="wrapper">
+  <div class="container">
+
+    <!-- Banner -->
+    <div class="banner">
+      <img src="cid:email_banner" alt="ConsultAITech — We Build It First, You Pay Only If You Love It" />
+    </div>
+
+    <!-- Body -->
+    <div class="body-text">
+      <p>Hi {{first_name}},</p>
+      <p>I was looking at {{niche_descriptor}} in {{city}} and came across <strong>{{business_name}}</strong> — great work.</p>
+
+      <!-- Insight hook block — personalised to what was found in research -->
+      <div class="insight-block">
+        {{insight_hook}}
+      </div>
+
+      <p>I ask because most {{niche_short}} I look at are losing a chunk of after-hours interest — enquiries that go through DMs or WhatsApp create delays that kill conversions.</p>
+
+      <p>I build digital systems for {{niche_short}} — online booking, AI chatbots that handle WhatsApp and Instagram DMs around the clock, websites, mobile apps, and automated follow-up workflows. The right starting point depends on where <strong>{{business_name}}</strong> is actually losing the most time or clients.</p>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta-block">
+      <a href="{{tracked_url}}" class="cta-btn">See What I'd Build for {{business_name}} →</a>
+      <p class="cta-sub">Takes 48 hours · No charge · No obligation</p>
+    </div>
+
+    <!-- P.S. free offer -->
+    <div class="ps-block">
+      <strong>P.S.</strong> I build first — you pay only if you want to keep it.
+      Zero upfront cost, no contract, no risk.
+      I'd rather show you what's possible on your actual business than pitch you on it.
+    </div>
+
+    <!-- Signature -->
+    <div class="sig-block">
+      <div class="sig-name">{{sender_name}}</div>
+      <div>Digital Systems · AI &amp; Automation · Web &amp; Mobile</div>
+      <div class="sig-url"><a href="{{company_url}}">{{company_url_short}}</a></div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      You're receiving this because I personally researched {{business_name}}'s digital presence.
+      · <a href="{{unsubscribe_url}}">Unsubscribe</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- Tracking pixel (1x1, invisible) -->
+<img class="tpx" src="{{tracking_pixel_url}}" width="1" height="1" alt="" />
+
+</body>
+</html>
